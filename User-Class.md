@@ -42,5 +42,9 @@ our_user_list = intersection.user.search_for_users("Feeeeddmmmeee")
 
 for user in our_user_list:
    if user.name == "Feeeeddmmmeee":
+      final_user = user
       break
+
+# Now after we got that exact user we can finally use it
+print(final_user.lastLogin)
 ```
