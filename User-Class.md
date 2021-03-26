@@ -7,7 +7,7 @@
 - **maps** - the amount of maps. Shouldn't be confused with the `get_user_maps()` function.
 - **name** - user's name. A string.
 - **followers** - the amount of followers.
-- **get_user_maps(resultsPerPage, page)** - a function returning **a list** of maps the user has. `resultsPerPage` indicated how many maps you want to get per each page while `page` specifies which page you want to get. `page` starts with 0, `resultsPerPage` starts with 1.
+- **get_user_maps(resultsPerPage, page)** - a function returning **a list** of maps the user has. `resultsPerPage` indicated how many maps you want to get per each page while `page` specifies which page you want to get. `page` starts with 0, `resultsPerPage` starts with 1. This function is explained in the wiki page about the Map class.
 
 ***
 
