@@ -1,12 +1,12 @@
 ## User is a class representing an IC user and some of it's functionality. 
 
 ### Every User object has:
-- **objectId** - an ID (visible in the game). It can also be used for getting map info. IDs are integers, usually about 5 - 7 characters long
-- **gameVersion** - I am not entirely sure about it's purpose but it most likely means the version of the game the user has recently logged in with. It's an integer
+- **objectId** - an ID (visible in the game). It can also be used for getting map info. IDs are integers, usually about 5 - 7 characters long.
+- **gameVersion** - I am not entirely sure about it's purpose but it most likely means the version of the game the user has recently logged in with. It's an integer.
 - **lastLogin** - date of the user's last login to the game in milliseconds.
 - **maps** - the amount of maps. Shouldn't be confused with the `get_user_maps()` function.
 - **name** - user's name. A string.
-- **followers** - the amount of followers
+- **followers** - the amount of followers.
 - **get_user_maps(resultsPerPage, page)** - a function returning **a list** of maps the user has. `resultsPerPage` indicated how many maps you want to get per each page while `page` specifies which page you want to get. `page` starts with 0, `resultsPerPage` starts with 1.
 
 ***
