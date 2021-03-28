@@ -1,5 +1,5 @@
 # intersection.py
-### intersection.py is an API wrapper designed to make your life simpler while working with IC's API. You can check other pages for more in depth documentation.
+### intersection.py is an API wrapper designed to make your life simpler while working with IC's API. You can check other pages for more in depth documentation. It is recommended to see the documentation of the User class first.
 
 There are 2 main classes used across the entire project. These classes are:
 
