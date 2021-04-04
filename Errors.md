@@ -43,3 +43,27 @@ Traceback (most recent call last):
     raise intersection.errors.errors.mapNotFoundError
 intersection.errors.errors.mapNotFoundError: The requested map does not exist!
 ```
+
+## Errors can be used to notify the user when something's not working properly
+
+Let's say you had an app that would ask the user for an ID and then would print a name that the ID points to
+```py
+import intersection
+
+ID = input("Enter a number representing an ID: ")
+user = intersection.user.get_user(ID)
+print(user.name)
+```
+This would work perfectly fine until the user inputs an ID that doesn't exist. The program would just close without giving him any further explanation. That's when you can use the `userNotFoundError` error!
+```py
+import intersection
+from intersection.ext import errors
+
+ID = input("Enter a number representing an ID: ")
+
+try:
+    user = intersection.user.get_user(ID)
+    print(user.name)
+except errors.userNotFoundError:
+    print("The ID is invalid!")
+```
