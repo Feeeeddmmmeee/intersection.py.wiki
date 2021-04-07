@@ -21,7 +21,10 @@
 - **deleted** - Indicates if the map is deleted or not. However you can't see deleted maps (bool).
 - **objectId** - MAP'S ID (not author's).
 - **authorName** - name of the author.
-- **is_in_trending(mode, time, trendsystem)** - a function. Returns a bool. True if the map is currently in that trending category, False if it isn't. `Mode` is an integer specifying the game mode (the same as `gameModeGroup`), `time` can be "day", "week", "month" and `trendsystem` specifies the way the maps are sorted (an integer)
+- **is_in_trending(time, trendsystem)** - a function. Returns a bool. True if the map is currently in that trending category, False if it isn't. `time` can be "day", "week", "month" and `trendsystem` specifies the way the maps are sorted (an integer)
+- **get_author()** - a function returning a User object created from the author ID in the Map object.
+- **get_highscore_user()** - same as `get_author()` but uses the highScoreUser ID.
+- **get_trending_position(time, trendsystem)** - returns an integer (position in trending, 0 - first) if the map is in trending and if not raises the `mapNotInTrendingError` error
 
 ***
 
@@ -52,7 +55,7 @@ import intersection
 
 maps = intersection.map.get_maps(2452411, 50, 0)
 
-if maps[0].is_in_trending(2, "day", 1):
+if maps[0].is_in_trending("day", 1):
    print("This map is in trending!")
 else:
    print("This map is not in trending :(")
