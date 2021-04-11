@@ -23,8 +23,8 @@ Traceback (most recent call last):
   File "c:\Users\your-directory\intersection\user.py", line 108, in get_user
     api = intersection.url.url.user_info(id)
   File "c:\Users\your-directory\intersection\url\url.py", line 41, in user_info
-    raise intersection.errors.errors.userNotFoundError
-intersection.errors.errors.userNotFoundError: The requested user does not exist!
+    raise intersection.ext.errors.userNotFoundError
+intersection.ext.errors.userNotFoundError: The requested user does not exist!
 ```
 - Trying to get map info using `get_top_maps()` but not specifying the arguments correctly:
 ```py
@@ -41,8 +41,8 @@ Traceback (most recent call last):
   File "c:\Users\your-directory\intersection\url\url.py", line 160, in get_top_maps
     api = intersection.url.url.map_top(mode, time, trendsystem)
   File "c:\Users\your-directory\intersection\url\url.py", line 53, in map_top
-    raise intersection.errors.errors.mapNotFoundError
-intersection.errors.errors.mapNotFoundError: The requested map does not exist!
+    raise intersection.ext.errors.mapNotFoundError
+intersection.ext.errors.mapNotFoundError: The requested map does not exist!
 ```
 
 ## Errors can be used to notify the user when something's not working properly
