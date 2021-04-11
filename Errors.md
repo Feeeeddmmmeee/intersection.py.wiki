@@ -4,6 +4,7 @@
 - **mapNotInTrendingError** - This error is only raised when you try to use the `trending_position()` function but the map is not in trending.
 - **mapNotFoundError** - Can be caused by everything that is related to getting map information and is raised when the requested map doesn't exist.
 - **userNotFoundError** - The same as `mapNotFoundError` but for users.
+- **noArgumentsError** - Error raised when you run some of the functions from intersection.ext.tools with no arguments.
 
 ### Examples of what can cause errors.
 - Invalid user IDs:
