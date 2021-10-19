@@ -31,6 +31,6 @@ This section contains all the documentation.
 ### followers
 - Amount of followers
 - Type: int
-### get_user_maps()
+### get_user_maps(**kwargs)
 - Maps created by the user
 - Returns: list of [Map]()
