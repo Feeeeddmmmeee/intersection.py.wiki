@@ -1,11 +1,11 @@
-# Installation and updates
-### In almost every single case you will want to use pip and not github to download the package. In the github page you can find the newest version currently available but this doesn't make it a release which means it might not work properly. For stable version either check [PYPI](https://pypi.org/project/intersection.py/) or the [release tab](https://github.com/Feeeeddmmmeee/intersection.py/releases) on github.
+# Installation
+You can install the package from [PYPI](https://pypi.org/project/intersection.py/) using pip or manually clone it from Github instead.
 
-## PYPI installation guide
-- First of all go to the pypi page and check what the newest version available is by going to the release history tab (github and pypi versions may vary)
-- Open your command prompt by searching "cmd" in your search bar.
-- Type in the following command: `pip install intersection.py==VERSION` and replace the word VERSION with the newest version (versions may look like 0.1.5a0 for example)
-- Everything should work fine, if it doesn't you can open an issue on github to report a bug.
+## Quick installation guide
+1. Open you search bar and type *cmd* to open your command prompt.
+2. Type ***pip install intersection.py*** to download the package.
+3. To check whether intersection.py was installed successfully type ***pip freeze*** and look for the package name and version.
+4. If the version isn't the right one try reinstalling the package by running ***pip install intersection.py==version*** (make sure to replace *version* with your desired package version)
 
-## PYPI update guide
-To update your version repeat everything that was written in the installation guide but use a different version that is currently installed on your computer. The command will automatically install any other versions you have installed and install the one you want.
+## Updating the package
+- To update the package run ***pip install intersection.py==version*** but choose a different version.
