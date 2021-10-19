@@ -1,7 +1,7 @@
 # intersection.py
 intersection.py is a simple API wrapper for Intersection Controller.
 
-### Features:
+### Features
 - Implements the entire API
 - Object oriented (Python's "dictionary" syntax can be used as well. check [intersection.ext.url]())
 
