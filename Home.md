@@ -7,7 +7,7 @@ intersection.py is a simple API wrapper for Intersection Controller.
 
 ### Getting started
 If you don't know where to start, these resources might help.
-- **First steps:** [Downloading the package](https://github.com/Feeeeddmmmeee/intersection.py/wiki/Installation-and-updates) | [Creating a basic user info application](https://github.com/Feeeeddmmmeee/intersection.py/wiki/Introduction)
+- **First steps:** [Downloading the package](https://github.com/Feeeeddmmmeee/intersection.py/wiki/Downloading) | [Creating a basic user info application](https://github.com/Feeeeddmmmeee/intersection.py/wiki/Introduction)
 - **Documentation:** [User class](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#user) | [Map class]() | [Comment class]() | [Highscore class]()
 - **Common errors:** [Common errors]()
 - **Still having problems:** DM me on Discord
