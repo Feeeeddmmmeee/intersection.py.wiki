@@ -2,7 +2,7 @@
 These guides were made to help introduce new people to the package.
 
 ## Creating a simple IC application
-First things first - we need to think of what we want to create. Let's start off with a really basic application allowing users to get IC user data. Classes used in this guide: [User]()
+First things first - we need to think of what we want to create. Let's start off with a really basic application allowing users to get IC user data. Classes used in this guide: [User](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#user)
 
 - What do we need the user to input?
    * A name / ID to search for.
