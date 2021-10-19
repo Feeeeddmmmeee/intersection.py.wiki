@@ -10,7 +10,7 @@ If you don't know where to start, these resources might help.
 - **First steps:** [Downloading the package](https://github.com/Feeeeddmmmeee/intersection.py/wiki/Installation-and-updates) | [Creating a basic user info application]()
 - **Documentation:** [User class]() | [Map class]() | [Comment class]() | [Highscore class]()
 - **Common errors:** [Common errors]()
-- **Still having problems:** DM me on Discord.
+- **Still having problems:** DM me on Discord
 
 ### Extensions
 intersection.ext contains functionality that could be helpful for some people.
