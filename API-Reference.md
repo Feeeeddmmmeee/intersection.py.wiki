@@ -32,4 +32,5 @@ This section contains all the documentation.
 - Amount of followers
 - Type: int
 ### get_user_maps()
-list of [Map](): Maps created by the user
+- Maps created by the user
+- Returns: list of [Map]()
