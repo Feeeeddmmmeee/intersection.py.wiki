@@ -31,4 +31,3 @@ This section contains all the documentation.
 ### followers
 - Amount of followers
 - Type: int
-### maps
