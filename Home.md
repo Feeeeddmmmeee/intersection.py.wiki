@@ -5,12 +5,12 @@ intersection.py is a simple API wrapper for Intersection Controller.
 - Implements the entire API
 - Object oriented (Python's "dictionary" syntax can be used as well. check [intersection.ext.url]())
 
-## Getting started
+### Getting started
 If you don't know where to start, these resources might help.
 - **First steps:** [Downloading the package]() | [Creating a basic user info application]()
 - **Documentation:** [User class]() | [Map class]() | [Comment class]() | [Highscore class]()
 - **Still having problems:** DM me on Discord.
 
-## Extensions
+### Extensions
 intersection.ext contains functionality that could be helpful for some people.
 - [intersection.ext.url](): Dictionaries instead of classes
