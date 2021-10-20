@@ -60,13 +60,13 @@ This section contains all the documentation.
    * [authorName](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#authorname)
 
 - Methods
-   * def [get_author](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#getauthor)
-   * def [get_highscore_user](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#gethighscoreuser)
-   * def [is_in_trending](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#isintrendingkwargs)
-   * def [get_trending_position](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#gettrendingpositionkwargs)
-   * def [get_comments](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#getcommentskwargs)
-   * def [get_thumbnail_url](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#getthumbnailurl)
-   * def [get_highscores](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#gethighscoreskwargs)
+   * def [get_author](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#get_author)
+   * def [get_highscore_user](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#get_highscore_user)
+   * def [is_in_trending](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#is_in_trendingkwargs)
+   * def [get_trending_position](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#get_trending_positionkwargs)
+   * def [get_comments](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#get_commentskwargs)
+   * def [get_thumbnail_url](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#get_thumbnail_url)
+   * def [get_highscores](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#get_highscoreskwargs)
 ### name
 - The name of the map
 - Type: [str](https://docs.python.org/3/library/stdtypes.html#str)
