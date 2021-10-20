@@ -60,13 +60,13 @@ This section contains all the documentation.
    * [authorName](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#authorname)
 
 - Methods
-   * def [get_author]()
-   * def [get_highscore_user]()
-   * def [is_in_trending]()
-   * def [get_trending_position]()
-   * def [get_comments]()
-   * def [get_thumbnail_url]()
-   * def [get_highscores]()
+   * def [get_author](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#getauthor)
+   * def [get_highscore_user](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#gethighscoreuser)
+   * def [is_in_trending](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#isintrendingkwargs)
+   * def [get_trending_position](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#gettrendingpositionkwargs)
+   * def [get_comments](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#getcommentskwargs)
+   * def [get_thumbnail_url](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#getthumbnailurl)
+   * def [get_highscores](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#gethighscoreskwargs)
 ### name
 - The name of the map
 - Type: [str](https://docs.python.org/3/library/stdtypes.html#str)
@@ -127,3 +127,24 @@ This section contains all the documentation.
 ### authorName
 - The author's name
 - Type: [str](https://docs.python.org/3/library/stdtypes.html#str)
+### get_author()
+- Returns the author object
+- Type: [User](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#user)
+### get_highscore_user()
+- Returns the highscore user object
+- Type: [User](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#user)
+### is_in_trending(**kwargs)
+- Checks whether the map is in a certain trending category
+- Type: [bool](https://docs.python.org/3/library/functions.html#bool)
+### get_trending_position(**kwargs)
+- Checks the map's position in a certain trending category (starting from 0)
+- Type: [int](https://docs.python.org/3/library/functions.html#int)
+### get_comments(**kwargs)
+- Returns comments matching the given criteria
+- Type: [list](https://docs.python.org/3/glossary.html#term-list) of [Comment]()
+### get_thumbnail_url()
+- Returns the map's thumbnail url
+- Type: [str](https://docs.python.org/3/library/stdtypes.html#str)
+### get_highscores(**kwargs)
+- Returns highscores matching the given criteria 
+- Type: [list](https://docs.python.org/3/glossary.html#term-list) of [Highscore]()
