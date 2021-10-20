@@ -12,7 +12,7 @@ This section contains all the documentation.
    * [followers](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#followers)
 
 - Methods
-   * def [get_user_maps](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#get_user_maps)
+   * def [get_user_maps](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#get_user_mapskwargs)
 ### objectId
 - ID of the user
 - Type: [int](https://docs.python.org/3/library/functions.html#int)
