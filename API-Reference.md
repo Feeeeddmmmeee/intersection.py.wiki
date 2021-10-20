@@ -33,7 +33,7 @@ This section contains all the documentation.
 - Type: [int](https://docs.python.org/3/library/functions.html#int)
 ### get_user_maps(**kwargs)
 - Maps created by the user
-- Type: [list](https://docs.python.org/3/glossary.html#term-list) of [Map]()
+- Type: [list](https://docs.python.org/3/glossary.html#term-list) of [Map](https://github.com/Feeeeddmmmeee/intersection.py/wiki/API-Reference#map)
 
 ## Map
 *class* intersection.Map()
